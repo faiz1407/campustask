@@ -1,0 +1,24 @@
+{
+  "name": "campustask-backend",
+  "version": "0.1.0",
+  "description": "REST API for CampusTask, a student assignment and deadline tracker",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --runInBand"
+  },
+  "keywords": ["express", "rest-api", "student", "task-tracker"],
+  "author": "Faizan Parihar",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.0",
+    "supertest": "^7.0.0"
+  }
+}
