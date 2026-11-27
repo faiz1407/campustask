@@ -119,6 +119,8 @@ The latest report is `week 5/campustask/docs/Week5_Task_Testing_Strategy_Quality
 
 Earlier reports cover planning and requirements (Week 1), architecture and mockups (Week 2), the implementation roadmap and code structure (Week 3), and coding style and inline documentation (Week 4).
 
+The latest CI run for the Week 5 quality gate passed all three jobs: https://github.com/faiz1407/campustask/actions/runs/46018710111.
+
 ## Roadmap
 
 1. Design: wireframes, database schema, API contract

@@ -39,4 +39,4 @@ No open blocker or critical defects. `DEFECT_LOG.md` illustrates the reporting f
 
 ## Sign-off
 
-Quality gate passed on 27 November 2026. The automated evidence is the CI run linked from the repository README; this log records the same commands locally.
+Quality gate passed on 27 November 2026. Local commands are recorded above; the corresponding CI run with all three jobs passing (`test`, `week4`, `week5`) is https://github.com/faiz1407/campustask/actions/runs/46018710111.
