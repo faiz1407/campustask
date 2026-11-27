@@ -39,3 +39,25 @@ jobs:
       - run: npm run format:check
       - run: npm test
       - run: npm run docs:api
+
+  week5:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: week 5/campustask/backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: week 5/campustask/backend/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm run test:unit
+      - run: npm run test:integration
+      - run: npm run test:system
+      - run: npm run test:acceptance
+      - run: npm run test:coverage
+      - run: npm run docs:api

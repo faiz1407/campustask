@@ -1,0 +1,27 @@
+ID,Phase,Work package,Start week,End week,Estimated hours,Depends on,Requirements,Milestone,Status
+WP1.1,1 Planning,Requirements baseline,1,1,14,-,All FR/NFR,M1,Done
+WP1.2,1 Planning,Repository scaffold and CI,1,1,6,WP1.1,NFR-06,M1,Done
+WP2.1,2 Design,Wireframes for core screens,2,2,8,WP1.1,FR-03 to FR-09,M2,Drafted
+WP2.2,2 Design,Database schema and API contract,2,3,9,WP1.1,FR-01 to FR-11,M2,Drafted
+WP2.3,2 Design,Architecture and code structure plan,2,3,8,WP2.2,"NFR-02, 06, 08",M2,Drafted
+WP3.1,3 Backend,PostgreSQL setup and migrations,3,3,8,WP2.2,NFR-04,M3,Planned
+WP3.2,3 Backend,Task repository on PostgreSQL,3,4,10,WP3.1,FR-03 to FR-08,M3,Planned
+WP3.3,3 Backend,Courses module,4,4,8,WP3.2,FR-11,M3,Planned
+WP3.4,3 Backend,Dashboard summary endpoint,4,5,6,WP3.2,FR-09,M3,Planned
+WP3.5,3 Backend,"Logging, pagination, hardening",5,6,8,WP3.2,"NFR-01, NFR-06",M3,Planned
+WP4.1,4 Frontend,Front-end module structure,4,4,8,WP2.1,"NFR-05, NFR-06",M3,Planned
+WP4.2,4 Frontend,Task list and filters,5,5,10,WP4.1; WP3.2,"FR-04, 07, 08",M3,Planned
+WP4.3,4 Frontend,Task form and validation,5,6,8,WP4.1,"FR-03, 05, 06",M3,Planned
+WP4.4,4 Frontend,Dashboard UI and responsive layout,6,6,8,WP4.2; WP3.4,"FR-09, NFR-05",M3,Planned
+WP4.5,4 Frontend,Accessibility pass,6,6,6,WP4.4,NFR-07,M3,Planned
+WP5.1,5 Auth and reminders,Authentication back end,7,8,9,WP3.2,"FR-01, 02, NFR-02",M4,Planned
+WP5.2,5 Auth and reminders,Authentication UI,8,8,4,WP5.1; WP4.3,"FR-01, FR-02",M4,Planned
+WP5.3,5 Auth and reminders,Reminder service and scheduler,8,8,8,WP5.1,FR-10,M4,Planned
+WP5.4,5 Auth and reminders,Email adapter and reminder UI,8,8,4,WP5.3,FR-10,M4,Planned
+WP6.1,6 Testing,Test expansion to 70 percent coverage,7,7,8,WP3.2,NFR-06,M5,Planned
+WP6.2,6 Testing,Security tests,9,9,5,WP5.1,NFR-02,M5,Planned
+WP6.3,6 Testing,Load test and tuning,9,9,4,WP3.5,NFR-01,M5,Planned
+WP6.4,6 Testing,Pilot usability test and fixes,9,9,8,WP5.2; WP4.5,NFR-03,M5,Planned
+WP7.1,7 Deployment,Deployment pipeline,9,10,6,WP5.4,"NFR-04, NFR-10",M6,Planned
+WP7.2,7 Deployment,Documentation and user guide,10,10,6,WP6.4,All,M6,Planned
+WP7.3,7 Deployment,Final review and release v1.0.0,10,10,3,WP7.1; WP7.2; WP6.4,All,M6,Planned

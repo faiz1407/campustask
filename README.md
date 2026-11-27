@@ -2,7 +2,7 @@
 
 A student assignment and deadline tracker. Students record tasks with a course, due date and priority, see what is due next, and spot what is overdue.
 
-This repository contains the four weekly deliverables for the Junior Software Developer internship. The latest deliverable, **Week 4**, adds a coding style guide, an inline-documentation strategy and a fully documented CampusTask codebase with JSDoc, ESLint, Prettier and a 31-test quality gate.
+This repository contains the five weekly deliverables for the Junior Software Developer internship. The latest deliverable, **Week 5**, adds a testing strategy, a quality assurance plan and a tested CampusTask codebase with 69 automated tests across unit, integration, system and acceptance levels, plus coverage thresholds in CI.
 
 ## Weekly deliverables
 
@@ -12,6 +12,7 @@ This repository contains the four weekly deliverables for the Junior Software De
 | 2 | System architecture design and UI mockups | [`week 2/junior-software-developer-internship/campustask/`](week%202/junior-software-developer-internship/campustask/) |
 | 3 | Implementation roadmap and code structure | [`week 3/campustask/`](week%203/campustask/) |
 | 4 | Coding style guidelines and inline documentation | [`week 4/campustask/`](week%204/campustask/) |
+| 5 | Testing strategy and quality assurance plan | [`week 5/campustask/`](week%205/campustask/) |
 
 ## Project status
 
@@ -21,9 +22,11 @@ This repository contains the four weekly deliverables for the Junior Software De
 | System architecture design and UI mockups (Week 2) | Complete |
 | Implementation roadmap and code structure (Week 3) | Complete |
 | Coding style guide and inline documentation (Week 4) | Complete (`week 4/campustask/`) |
+| Testing strategy and QA plan (Week 5) | Complete (`week 5/campustask/`) |
 | Task API (create, list, update, delete, filter, overdue) | Implemented with in-memory storage, in a layered structure |
 | Simple web interface | Implemented |
-| Automated tests | 31 passing |
+| Automated tests | 69 passing in 8 suites (unit, integration, system, acceptance) |
+| Coverage | 97.56% statements, 92.72% branches, 100% functions, 98.65% lines |
 | Lint and formatting | ESLint and Prettier configured, zero issues |
 | Authentication, database, courses, reminders | Planned (see roadmap) |
 
@@ -48,12 +51,12 @@ This repository contains the four weekly deliverables for the Junior Software De
 ```bash
 # 1. Clone the repository
 git clone https://github.com/faiz1407/campustask.git
-cd "campustask/week 4/campustask/backend"
+cd "campustask/week 5/campustask/backend"
 
-# 2. Install dependencies
-npm install
+# 2. Install dependencies from the lock file
+npm ci
 
-# 3. Run the complete quality gate
+# 3. Run the complete quality gate (lint + format + tests + coverage thresholds)
 npm run check
 
 # 4. Generate the API documentation
@@ -96,22 +99,25 @@ campustask/
 ├── week 2/                     Architecture and mockup deliverable
 ├── week 3/                     Roadmap and code structure deliverable
 ├── week 4/
-│   └── campustask/             Latest codebase and Week 4 report
+│   └── campustask/             Week 4 codebase and report
+├── week 5/
+│   └── campustask/             Latest codebase and Week 5 report
 │       ├── backend/
 │       │   ├── src/            Express app, routes, services, store, validators
-│       │   ├── tests/          API, service, configuration and validator tests
+│       │   ├── tests/          Unit, integration, system and acceptance suites
+│       │   ├── jest.config.js  Coverage thresholds
 │       │   ├── eslint.config.js
 │       │   └── jsdoc.conf.json
 │       ├── frontend/           Simple web interface
-│       └── docs/               Style guide, four weekly reports and diagrams
-└── .github/workflows/ci.yml    Runs both codebases on every push
+│       └── docs/               QA plan, test cases, five weekly reports and diagrams
+└── .github/workflows/ci.yml    Runs the codebases and quality gates on every push
 ```
 
 ## Documentation
 
-The latest report is `week 4/campustask/docs/Week4_Task_Coding_Style_Guidelines_Inline_Documentation.docx`. It covers naming, formatting, commenting, JSDoc/Javadoc/docstrings, tooling, six worked examples and team collaboration. The short rules are in `week 4/campustask/docs/STYLE_GUIDE.md`.
+The latest report is `week 5/campustask/docs/Week5_Task_Testing_Strategy_Quality_Assurance_Plan.docx`. It covers the testing lifecycle, the four test levels, TDD/BDD and tools, worked test cases, defect management and continuous improvement. The accompanying plan and artefacts are in `week 5/campustask/docs/qa/`.
 
-Earlier reports cover planning and requirements (Week 1), architecture and mockups (Week 2), and the implementation roadmap and code structure (Week 3).
+Earlier reports cover planning and requirements (Week 1), architecture and mockups (Week 2), the implementation roadmap and code structure (Week 3), and coding style and inline documentation (Week 4).
 
 ## Roadmap
 
@@ -119,8 +125,8 @@ Earlier reports cover planning and requirements (Week 1), architecture and mocku
 2. Backend: PostgreSQL storage, courses
 3. Frontend: dashboard summary, improved layout
 4. Accounts: registration, login, access control
-5. Reminders: scheduler and email
-6. Testing, deployment and documentation for version 1.0
+5. Testing: unit, integration, system and acceptance (Week 5 plan and execution log)
+6. Deployment and documentation for version 1.0
 
 ## Contributing and workflow
 
