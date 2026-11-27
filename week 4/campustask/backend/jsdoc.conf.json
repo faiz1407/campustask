@@ -1,0 +1,5 @@
+{
+  "source": { "include": ["src", "README.md"], "includePattern": ".+\\.js$" },
+  "opts": { "destination": "../docs/api", "recurse": true, "readme": "README.md" },
+  "templates": { "cleverLinks": true }
+}

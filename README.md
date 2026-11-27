@@ -2,16 +2,29 @@
 
 A student assignment and deadline tracker. Students record tasks with a course, due date and priority, see what is due next, and spot what is overdue.
 
-This repository contains the **Week 1 deliverable** for the Junior Software Developer internship: the project planning and requirements analysis document, plus a working starter scaffold that implements the first user stories and proves the planned architecture.
+This repository contains the four weekly deliverables for the Junior Software Developer internship. The latest deliverable, **Week 4**, adds a coding style guide, an inline-documentation strategy and a fully documented CampusTask codebase with JSDoc, ESLint, Prettier and a 31-test quality gate.
+
+## Weekly deliverables
+
+| Week | Deliverable | Location |
+| --- | --- | --- |
+| 1 | Project planning and requirements analysis | [`week 1/junior-software-developer-internship/campustask/`](week%201/junior-software-developer-internship/campustask/) |
+| 2 | System architecture design and UI mockups | [`week 2/junior-software-developer-internship/campustask/`](week%202/junior-software-developer-internship/campustask/) |
+| 3 | Implementation roadmap and code structure | [`week 3/campustask/`](week%203/campustask/) |
+| 4 | Coding style guidelines and inline documentation | [`week 4/campustask/`](week%204/campustask/) |
 
 ## Project status
 
 | Area | Status |
 | --- | --- |
-| Planning and requirements document | Complete (`docs/`) |
-| Task API (create, list, update, delete, filter, overdue) | Implemented with in-memory storage |
+| Planning and requirements document (Week 1) | Complete |
+| System architecture design and UI mockups (Week 2) | Complete |
+| Implementation roadmap and code structure (Week 3) | Complete |
+| Coding style guide and inline documentation (Week 4) | Complete (`week 4/campustask/`) |
+| Task API (create, list, update, delete, filter, overdue) | Implemented with in-memory storage, in a layered structure |
 | Simple web interface | Implemented |
-| Automated tests | 11 passing |
+| Automated tests | 31 passing |
+| Lint and formatting | ESLint and Prettier configured, zero issues |
 | Authentication, database, courses, reminders | Planned (see roadmap) |
 
 ## Features in this scaffold
@@ -34,16 +47,19 @@ This repository contains the **Week 1 deliverable** for the Junior Software Deve
 
 ```bash
 # 1. Clone the repository
-git clone <repository-url>
-cd campustask/backend
+git clone https://github.com/faiz1407/campustask.git
+cd "campustask/week 4/campustask/backend"
 
 # 2. Install dependencies
 npm install
 
-# 3. Run the tests
-npm test
+# 3. Run the complete quality gate
+npm run check
 
-# 4. Start the server
+# 4. Generate the API documentation
+npm run docs:api
+
+# 5. Start the server
 npm start
 ```
 
@@ -76,22 +92,26 @@ Task fields: `title` (3 to 120 characters, required), `dueDate` (`YYYY-MM-DD`, r
 
 ```
 campustask/
-├── backend/
-│   ├── src/
-│   │   ├── app.js              Express app and middleware
-│   │   ├── server.js           Entry point
-│   │   ├── validators.js       Input validation
-│   │   ├── routes/tasks.js     Task endpoints
-│   │   └── store/taskStore.js  In-memory data store
-│   └── tests/tasks.test.js     API tests
-├── frontend/                   Simple web interface
-├── docs/                       Requirements document and diagrams
-└── .github/workflows/ci.yml    Runs tests on every push
+├── week 1/                     Planning and requirements deliverable
+├── week 2/                     Architecture and mockup deliverable
+├── week 3/                     Roadmap and code structure deliverable
+├── week 4/
+│   └── campustask/             Latest codebase and Week 4 report
+│       ├── backend/
+│       │   ├── src/            Express app, routes, services, store, validators
+│       │   ├── tests/          API, service, configuration and validator tests
+│       │   ├── eslint.config.js
+│       │   └── jsdoc.conf.json
+│       ├── frontend/           Simple web interface
+│       └── docs/               Style guide, four weekly reports and diagrams
+└── .github/workflows/ci.yml    Runs both codebases on every push
 ```
 
 ## Documentation
 
-The full planning document is in `docs/`. It covers the project overview, objectives, stakeholders, functional and non-functional requirements, user stories, use cases, scope, technical approach, timeline, risk analysis and a traceability matrix.
+The latest report is `week 4/campustask/docs/Week4_Task_Coding_Style_Guidelines_Inline_Documentation.docx`. It covers naming, formatting, commenting, JSDoc/Javadoc/docstrings, tooling, six worked examples and team collaboration. The short rules are in `week 4/campustask/docs/STYLE_GUIDE.md`.
+
+Earlier reports cover planning and requirements (Week 1), architecture and mockups (Week 2), and the implementation roadmap and code structure (Week 3).
 
 ## Roadmap
 
