@@ -1,0 +1,9 @@
+# Default owner for code review
+* @faiz1407
+
+# High-risk areas
+/backend/src/validators.js @faiz1407
+/backend/src/errors.js @faiz1407
+/backend/src/app.js @faiz1407
+/.github/workflows/ @faiz1407
+/docs/openapi.yaml @faiz1407

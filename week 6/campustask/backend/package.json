@@ -1,0 +1,47 @@
+{
+  "name": "campustask-backend",
+  "version": "0.1.0",
+  "description": "REST API for CampusTask, a student assignment and deadline tracker (Week 6 final integration and review)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --runInBand",
+    "test:unit": "jest --runInBand tests/config.test.js tests/taskService.test.js tests/validators.test.js tests/unit",
+    "test:integration": "jest --runInBand tests/integration",
+    "test:system": "jest --runInBand tests/system",
+    "test:acceptance": "jest --runInBand tests/acceptance",
+    "lint": "eslint src tests jest.config.js",
+    "format": "prettier --write src tests jest.config.js ../frontend",
+    "format:check": "prettier --check src tests jest.config.js ../frontend",
+    "test:coverage": "jest --runInBand --coverage",
+    "docs:api": "jsdoc -c jsdoc.conf.json",
+    "check": "npm run lint && npm run format:check && npm run test:coverage"
+  },
+  "keywords": [
+    "express",
+    "rest-api",
+    "student",
+    "task-tracker"
+  ],
+  "author": "Faizan Parihar",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.15.0",
+    "eslint-plugin-jsdoc": "^65.5.5",
+    "globals": "^17.14.0",
+    "jest": "^29.7.0",
+    "jsdoc": "^4.0.5",
+    "nodemon": "^3.1.0",
+    "prettier": "^3.10.1",
+    "supertest": "^7.0.0"
+  }
+}
