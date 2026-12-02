@@ -15,7 +15,7 @@
 | Feedback loop defined | Pass | Labelled comments and five-step loop in strategy and report |
 | QA post-integration covered | Pass | CI pipeline, 69 tests, coverage thresholds in Section 7 |
 | Documentation complete | Pass | All artefacts listed in Section 8 of the report |
-| Quality gate | Pass | `npm run check` and `npm run docs:api` locally; CI workflow updated |
+| Quality gate | Pass | `npm run check` and `npm run docs:api` locally; CI passed all four jobs (https://github.com/faiz1407/campustask/actions/runs/46830239902) |
 
 ## Feedback handled during self-review
 

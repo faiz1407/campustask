@@ -7,6 +7,7 @@
 - [x] Unit, integration, system and acceptance tests pass
 - [x] Coverage thresholds pass
 - [x] JSDoc/API docs generate
+- [x] CI passed all four jobs (`test`, `week4`, `week5`, `week6`): https://github.com/faiz1407/campustask/actions/runs/46830239902
 
 ## Integration
 

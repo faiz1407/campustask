@@ -124,7 +124,7 @@ The latest report is `week 6/campustask/docs/Week6_Task_Final_Integration_Code_R
 
 Earlier reports cover planning and requirements (Week 1), architecture and mockups (Week 2), the implementation roadmap and code structure (Week 3), coding style and inline documentation (Week 4), and testing strategy and QA (Week 5).
 
-The latest CI run for the Week 5 quality gate passed all three jobs: https://github.com/faiz1407/campustask/actions/runs/46018710111.
+The latest CI run for the Week 6 quality gate passed all four jobs (`test`, `week4`, `week5`, `week6`): https://github.com/faiz1407/campustask/actions/runs/46830239902.
 
 ## Roadmap
 
